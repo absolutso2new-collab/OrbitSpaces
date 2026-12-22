@@ -1,4 +1,4 @@
-import type { SpaceThemePreset } from "./types.ts";
+﻿import type { SpaceThemePreset } from "./types.ts";
 
 /** Build-time version injected by Vite from `package.json`, with neutral non-Vite test fallback. */
 export const APP_VERSION: string =
@@ -9,8 +9,8 @@ export const APP_VERSION: string =
  * Enforced for exact byte parity by `tests/contracts.test.ts`.
  */
 export const CURRENT_TERMS_VERSION = 1;
-export const CREATOR_LINKEDIN_URL = "https://www.linkedin.com/in/keithlihk/";
-export const OFFICIAL_GITHUB_REPO_URL = "https://github.com/keithligh/CoGravity";
+export const CREATOR_LINKEDIN_URL = "https://github.com/absolutso2new-collab/OrbitSpaces";
+export const OFFICIAL_GITHUB_REPO_URL = "https://github.com/absolutso2new-collab/OrbitSpaces";
 export const OFFICIAL_GITHUB_DISPLAY = OFFICIAL_GITHUB_REPO_URL.replace(/^https?:\/\//, "");
 
 export const DEFAULT_THEMES: SpaceThemePreset[] = [
@@ -44,3 +44,4 @@ export function isTauriRuntime(): boolean {
     Boolean((window as unknown as { __TAURI_INTERNALS__?: unknown }).__TAURI_INTERNALS__)
   );
 }
+

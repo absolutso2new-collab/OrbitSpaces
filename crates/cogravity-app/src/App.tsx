@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type FormEvent, type MouseEvent as ReactMouseEvent } from "react";
+﻿import { useEffect, useRef, useState, type FormEvent, type MouseEvent as ReactMouseEvent } from "react";
 import { invoke } from "@tauri-apps/api/core";
 import { open } from "@tauri-apps/plugin-dialog";
 import { SpaceCard } from "./components/SpaceCard.tsx";
@@ -916,7 +916,7 @@ export default function App() {
               <div className="inline-banner info">
                 <span>
                   {t.previewBannerBeforeCode}
-                  <code>CoGravity.exe</code>
+                  <code>OrbitSpaces.exe</code>
                   {t.previewBannerAfterCode}
                 </span>
               </div>
@@ -1273,3 +1273,4 @@ export default function App() {
     </div>
   );
 }
+
