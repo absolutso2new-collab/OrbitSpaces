@@ -490,7 +490,7 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
       "Although OrbitSpaces launches Google's unmodified official Antigravity.exe without patching binaries or proxying traffic, Windows keyring isolation (--user-data-dir, USERPROFILE/HOME, SSH_CONNECTION, and local -keyring-unavailable markers) relies on Antigravity's internal fallback behavior, which Google updates may change or break at any time. Secondary Spaces store local file-backed OAuth session files inside <space>\\home\\.gemini\\ protected by Windows filesystem permissions rather than Windows Credential Manager: secure your PC, never use shared/untrusted hosts, never sync Spaces\\ to shared cloud storage, and encrypt removable USB drives (e.g., BitLocker) in Portable Mode. Google LLC retains sole discretion to flag, rate-limit, or suspend access; OrbitSpaces provides zero ToS immunity.",
     termsSection4Title: "4. \"AS IS\" Disclaimer, Zero Maintainer Liability & Non-Affiliation",
     termsSection4Body:
-      'Originally created by Keith Li (https://github.com/absolutso2new-collab/OrbitSpaces"AS IS" and "AS AVAILABLE" without warranty of any kind under the MIT License (which governs OrbitSpaces\'s own source code copyright only, requires preserving Keith Li\'s Original Creator Attribution in any reuse of the source code, and grants no rights under third-party Terms of Service). The authors, maintainers, and contributors are NOT responsible or liable for how any user or third party uses or misuses this software, nor for any direct, indirect, incidental, special, exemplary, or consequential damages under any legal theory, including Antigravity restrictions, account flags, suspensions, bans, quota or subscription forfeiture, credential exposure, or data loss. You use OrbitSpaces entirely at your own risk and, to the maximum extent permitted by law, agree to hold the authors harmless from claims arising from your misuse or Terms violations. Maintainers offer zero support for abuse and may modify or discontinue OrbitSpaces at any time. Independent open-source project; not affiliated with or endorsed by Google LLC. Not legal advice.',
+      'Maintained by w3ritt (https://github.com/absolutso2new-collab/OrbitSpaces). OrbitSpaces is provided "AS IS" and "AS AVAILABLE" without warranty of any kind under the MIT License (which governs OrbitSpaces\'s own source code copyright only, requires preserving Keith Li\'s Original Creator Attribution in any reuse of the source code, and grants no rights under third-party Terms of Service). The authors, maintainers, and contributors are NOT responsible or liable for how any user or third party uses or misuses this software, nor for any direct, indirect, incidental, special, exemplary, or consequential damages under any legal theory, including Antigravity restrictions, account flags, suspensions, bans, quota or subscription forfeiture, credential exposure, or data loss. You use OrbitSpaces entirely at your own risk and, to the maximum extent permitted by law, agree to hold the authors harmless from claims arising from your misuse or Terms violations. Maintainers offer zero support for abuse and may modify or discontinue OrbitSpaces at any time. Independent open-source project; not affiliated with or endorsed by Google LLC. Not legal advice.',
     termsAgreeCheckboxLabel:
       "I have read, understood, and agree to the OrbitSpaces Terms of Use, Fair Use Policy, Risk Disclosure, and Legal Disclaimer. I confirm I will only use authorized accounts, accept all risks, and will never abuse this software.",
     termsDeclineExitButton: "Decline & Exit",
@@ -761,7 +761,7 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
       "雖然 OrbitSpaces 啟動未修改的官方 Antigravity.exe 且不注入程式或代理流量，但 Windows 金鑰隔離（--user-data-dir、USERPROFILE/HOME、SSH_CONNECTION 與本機 -keyring-unavailable 標記）依賴 Antigravity 內部環境與檔案儲存備援機制，未來官方更新可能隨時變更或失效。次要空間會將 OAuth 工作階段檔案存於 <space>\\home\\.gemini\\ 本機目錄（受 Windows 檔案權限保護而非 Windows 認證管理員）：請確保電腦安全、勿於公用或不信任主機使用、勿將 Spaces\\ 同步至公開／共用雲端，並在隨身碟使用可攜版時啟用加密（如 BitLocker）。Google LLC 保留條款解釋、限流與停權之唯一決定權，使用 OrbitSpaces 不提供任何免責或防封鎖保證。",
     termsSection4Title: "4. 「現況」免責聲明、維護者零責任與非關聯聲明",
     termsSection4Body:
-      "本專案由 Keith Li (https://github.com/absolutso2new-collab/OrbitSpaces",
+      "本專案由 w3ritt 維護（https://github.com/absolutso2new-collab/OrbitSpaces）",
     termsAgreeCheckboxLabel:
       "我已詳閱、理解並同意 OrbitSpaces 使用條款、合理使用政策、風險揭露與免責聲明。我確認僅使用合法授權帳號、自行承擔所有風險，且絕不濫用本軟體。",
     termsDeclineExitButton: "不同意並結束",
@@ -1027,7 +1027,7 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
       "尽管 OrbitSpaces 启动未修改的官方 Antigravity.exe 且不注入程序或代理流量，但 Windows 凭据隔离（--user-data-dir、USERPROFILE/HOME、SSH_CONNECTION 与本地 -keyring-unavailable 标记）依赖 Antigravity 内部环境与文件存储回退机制，未来官方更新可能随时变更或失效。次要空间会将 OAuth 会话文件保存在 <space>\\home\\.gemini\\ 本地目录（受 Windows 文件权限保护而非 Windows 凭据管理器）：请确保电脑安全、切勿在公共或不信任主机上使用、切勿将 Spaces\\ 同步到公开/共享云盘，并在 U 盘使用便携版时启用加密（如 BitLocker）。Google LLC 保留条款解释、限流与封禁的唯一决定权，使用 OrbitSpaces 不提供任何免责或防封禁保证。",
     termsSection4Title: "4. 「按现状」免责声明、维护者零责任与非关联声明",
     termsSection4Body:
-      "本项目由 Keith Li (https://github.com/absolutso2new-collab/OrbitSpaces",
+      "本项目由 w3ritt 维护（https://github.com/absolutso2new-collab/OrbitSpaces）",
     termsAgreeCheckboxLabel:
       "我已仔细阅读、理解并同意 OrbitSpaces 使用条款、合理使用政策、风险披露与免责声明。我确认仅使用合法授权账号、自行承担全部风险，并绝不滥用本软件。",
     termsDeclineExitButton: "不同意并退出",
@@ -1073,6 +1073,7 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
     },
   },
 };
+
 
 
 
