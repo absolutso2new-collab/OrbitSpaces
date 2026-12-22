@@ -270,7 +270,7 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
     creatorFullCredit: "OrbitSpaces on GitHub",
     creatorCreditAria: "OrbitSpaces on GitHub (opens in browser)",
     followLinkedinAction: "GitHub Profile",
-    metaLinkedinAria: "GitHub Profile: Keith Li (opens in browser)",
+    metaLinkedinAria: "GitHub Profile: w3ritt (opens in browser)",
     officialGithubLink: "Official GitHub",
     officialGithubAria:
       "Open official OrbitSpaces GitHub repository in browser (verify official downloads)",
@@ -476,7 +476,7 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
       "Zero tolerance for abuse: never farm free-tier quotas, share or pool personal accounts across people, or bypass suspensions.",
       "Local session storage: secondary Spaces save sign-in files in your PC's Space folder; keep your Windows PC and Portable USB drives secure.",
       `Official download source only: get OrbitSpaces exclusively from ${OFFICIAL_GITHUB_DISPLAY} (with SHA-256 checksums) to avoid malware.`,
-      "Provided “AS IS” under MIT by Keith Li: independent open-source tool with no affiliation to Google LLC.",
+      "Provided “AS IS” under MIT by w3ritt: independent open-source tool with no affiliation to Google LLC.",
     ],
     termsFullClausesHeading: "Full Terms & Legal Disclaimers",
     termsSection1Title: "1. Intended Fair Use (Authorized Single-User Accounts Only)",
@@ -490,7 +490,7 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
       "Although OrbitSpaces launches Google's unmodified official Antigravity.exe without patching binaries or proxying traffic, Windows keyring isolation (--user-data-dir, USERPROFILE/HOME, SSH_CONNECTION, and local -keyring-unavailable markers) relies on Antigravity's internal fallback behavior, which Google updates may change or break at any time. Secondary Spaces store local file-backed OAuth session files inside <space>\\home\\.gemini\\ protected by Windows filesystem permissions rather than Windows Credential Manager: secure your PC, never use shared/untrusted hosts, never sync Spaces\\ to shared cloud storage, and encrypt removable USB drives (e.g., BitLocker) in Portable Mode. Google LLC retains sole discretion to flag, rate-limit, or suspend access; OrbitSpaces provides zero ToS immunity.",
     termsSection4Title: "4. \"AS IS\" Disclaimer, Zero Maintainer Liability & Non-Affiliation",
     termsSection4Body:
-      'Maintained by w3ritt (https://github.com/absolutso2new-collab/OrbitSpaces). OrbitSpaces is provided "AS IS" and "AS AVAILABLE" without warranty of any kind under the MIT License (which governs OrbitSpaces\'s own source code copyright only, requires preserving Keith Li\'s Original Creator Attribution in any reuse of the source code, and grants no rights under third-party Terms of Service). The authors, maintainers, and contributors are NOT responsible or liable for how any user or third party uses or misuses this software, nor for any direct, indirect, incidental, special, exemplary, or consequential damages under any legal theory, including Antigravity restrictions, account flags, suspensions, bans, quota or subscription forfeiture, credential exposure, or data loss. You use OrbitSpaces entirely at your own risk and, to the maximum extent permitted by law, agree to hold the authors harmless from claims arising from your misuse or Terms violations. Maintainers offer zero support for abuse and may modify or discontinue OrbitSpaces at any time. Independent open-source project; not affiliated with or endorsed by Google LLC. Not legal advice.',
+      'Maintained by w3ritt (https://github.com/absolutso2new-collab/OrbitSpaces). OrbitSpaces is provided "AS IS" and "AS AVAILABLE" without warranty of any kind under the MIT License (which governs OrbitSpaces\'s own source code copyright only, requires preserving w3ritt\'s Original Creator Attribution in any reuse of the source code, and grants no rights under third-party Terms of Service). The authors, maintainers, and contributors are NOT responsible or liable for how any user or third party uses or misuses this software, nor for any direct, indirect, incidental, special, exemplary, or consequential damages under any legal theory, including Antigravity restrictions, account flags, suspensions, bans, quota or subscription forfeiture, credential exposure, or data loss. You use OrbitSpaces entirely at your own risk and, to the maximum extent permitted by law, agree to hold the authors harmless from claims arising from your misuse or Terms violations. Maintainers offer zero support for abuse and may modify or discontinue OrbitSpaces at any time. Independent open-source project; not affiliated with or endorsed by Google LLC. Not legal advice.',
     termsAgreeCheckboxLabel:
       "I have read, understood, and agree to the OrbitSpaces Terms of Use, Fair Use Policy, Risk Disclosure, and Legal Disclaimer. I confirm I will only use authorized accounts, accept all risks, and will never abuse this software.",
     termsDeclineExitButton: "Decline & Exit",
@@ -545,10 +545,10 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
     documentTitle: "OrbitSpaces | Antigravity 2.0 多帳號獨立空間",
     navAriaLabel: "OrbitSpaces 導覽列",
     portableBadge: "可攜版",
-    creatorFullCredit: "OrbitSpaces by Keith Li - 在 LinkedIn 追蹤我",
-    creatorCreditAria: "OrbitSpaces by Keith Li - 在 LinkedIn 追蹤我（於瀏覽器開啟）",
+    creatorFullCredit: "OrbitSpaces by w3ritt - 在 LinkedIn 追蹤我",
+    creatorCreditAria: "OrbitSpaces by w3ritt - 在 LinkedIn 追蹤我（於瀏覽器開啟）",
     followLinkedinAction: "追蹤 LinkedIn",
-    metaLinkedinAria: "追蹤 LinkedIn：Keith Li（於瀏覽器開啟）",
+    metaLinkedinAria: "追蹤 LinkedIn：w3ritt（於瀏覽器開啟）",
     officialGithubLink: "官方 GitHub",
     officialGithubAria: "在瀏覽器開啟 OrbitSpaces 官方 GitHub 儲存庫（驗證官方下載來源）",
     verifyOnGithubAction: "前往 GitHub 驗證",
@@ -747,7 +747,7 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
       "嚴格禁止濫用：不得用於刷取免費額度、多人共享個人帳號或規避停權限制。",
       "本機儲存登入狀態：次要空間會將工作階段存於電腦資料夾中；請妥善保護電腦與可攜隨身碟。",
       `認明唯一官方下載來源：請僅從 ${OFFICIAL_GITHUB_DISPLAY} 下載（附 SHA-256 校驗碼），防範惡意竄改軟體。`,
-      "由 Keith Li 依 MIT 授權「現況」提供：獨立開源工具，與 Google LLC 無任何關聯。",
+      "由 w3ritt 依 MIT 授權「現況」提供：獨立開源工具，與 Google LLC 無任何關聯。",
     ],
     termsFullClausesHeading: "完整條款與法律免責聲明",
     termsSection1Title: "1. 合理使用範圍（僅限合法授權之個人帳號）",
@@ -811,10 +811,10 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
     documentTitle: "OrbitSpaces | Antigravity 2.0 多账号独立空间",
     navAriaLabel: "OrbitSpaces 导航栏",
     portableBadge: "便携版",
-    creatorFullCredit: "OrbitSpaces by Keith Li - 在 LinkedIn 关注我",
-    creatorCreditAria: "OrbitSpaces by Keith Li - 在 LinkedIn 关注我（在浏览器打开）",
+    creatorFullCredit: "OrbitSpaces by w3ritt - 在 LinkedIn 关注我",
+    creatorCreditAria: "OrbitSpaces by w3ritt - 在 LinkedIn 关注我（在浏览器打开）",
     followLinkedinAction: "关注 LinkedIn",
-    metaLinkedinAria: "关注 LinkedIn：Keith Li（在浏览器打开）",
+    metaLinkedinAria: "关注 LinkedIn：w3ritt（在浏览器打开）",
     officialGithubLink: "官方 GitHub",
     officialGithubAria: "在浏览器中打开 OrbitSpaces 官方 GitHub 仓库（验证官方下载来源）",
     verifyOnGithubAction: "前往 GitHub 验证",
@@ -1013,7 +1013,7 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
       "严格禁止滥用：严禁刷取免费配额、多人共享个人账号或规避既有封禁限制。",
       "本地保存登录会话：次要空间会将登录文件保存在电脑目录中；请妥善保护电脑与便携 U 盘。",
       `认准唯一官方下载来源：请仅从 ${OFFICIAL_GITHUB_DISPLAY} 下载（附 SHA-256 校验和），防范恶意篡改软件。`,
-      "由 Keith Li 按 MIT 许可「按现状」提供：独立开源工具，与 Google LLC 无任何关联。",
+      "由 w3ritt 按 MIT 许可「按现状」提供：独立开源工具，与 Google LLC 无任何关联。",
     ],
     termsFullClausesHeading: "完整条款与法律免责声明",
     termsSection1Title: "1. 合理使用范围（仅限合法授权的个人账号）",
@@ -1073,6 +1073,7 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
     },
   },
 };
+
 
 
 

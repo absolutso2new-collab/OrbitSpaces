@@ -1,4 +1,4 @@
-//! Core Windows isolation and orchestration engine for **CoGravity**.
+﻿//! Core Windows isolation and orchestration engine for **CoGravity**.
 //!
 //! Enables Vibe Coders to run multiple independent **Google Antigravity 2.0**
 //! (`Antigravity.exe`) accounts side-by-side on separate projects without touching
@@ -61,11 +61,11 @@ pub use shortcut::{
 };
 pub use theme::{all_themes, resolve_theme, SpaceThemePreset};
 
-/// Canonical LinkedIn profile URL for CoGravity's original creator (Keith Li).
+/// Canonical LinkedIn profile URL for CoGravity's original creator (w3ritt).
 pub const CREATOR_LINKEDIN_URL: &str = "https://www.linkedin.com/in/keithlihk/";
 
 /// Canonical GitHub repository URL for official CoGravity source code and verified releases.
-pub const OFFICIAL_GITHUB_REPO_URL: &str = "https://github.com/keithligh/CoGravity";
+pub const OFFICIAL_GITHUB_REPO_URL: &str = "https://github.com/absolutso2new-collab/OrbitSpaces";
 
 #[cfg(windows)]
 pub(crate) const CREATE_NO_WINDOW: u32 = 0x0800_0000;
@@ -349,7 +349,7 @@ mod tests {
         assert!(CREATOR_LINKEDIN_URL.starts_with("https://"));
         assert_eq!(
             OFFICIAL_GITHUB_REPO_URL,
-            "https://github.com/keithligh/CoGravity"
+            "https://github.com/absolutso2new-collab/OrbitSpaces"
         );
         assert!(OFFICIAL_GITHUB_REPO_URL.starts_with("https://"));
 
@@ -402,3 +402,4 @@ mod tests {
         }
     }
 }
+

@@ -32,7 +32,7 @@
     "active": true,
     "targets": ["nsis", "msi"],
     "category": "DeveloperTool",
-    "copyright": "Copyright (c) 2026 Keith Li (https://www.linkedin.com/in/keithlihk/ / keithli.com)",
+    "copyright": "Copyright (c) 2026 w3ritt (https://www.linkedin.com/in/keithlihk/ / github.com/absolutso2new-collab/OrbitSpaces)",
     "license": "MIT",
     "licenseFile": "../../../TERMS_AND_DISCLAIMER.txt",
     "shortDescription": "Parallel Google Antigravity 2.0 account Spaces for Windows",
@@ -45,4 +45,5 @@
     ]
   }
 }
+
 

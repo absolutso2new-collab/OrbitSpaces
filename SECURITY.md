@@ -1,4 +1,4 @@
-# Security & Privacy Policy
+﻿# Security & Privacy Policy
 
 CoGravity sits alongside your Google Antigravity 2.0 workspaces, so trust and transparency come first.
 
@@ -12,11 +12,11 @@ CoGravity sits alongside your Google Antigravity 2.0 workspaces, so trust and tr
 - **Cross-Process Settings Locking & Atomic File Replacement:** Every mutation to `spaces.json` across interactive GUI commands and headless `--launch` shortcuts is serialized via an in-process mutex and an exclusive Win32 OS file lock (`LockFileEx` on `spaces.json.lock`), and all managed state and icon files (`spaces.json`, `config.json`, `app_storage.json`, `GEMINI.md`, and `space-<theme>.ico`) are written via sibling `.tmp` + `sync_data()` + atomic replace.
 - **Deletion-Safe NTFS Junctions:** Deleting a Space unlinks every managed NTFS junction (`Desktop`, `Documents`, `Downloads`, and shared skill/plugin folders) before removing the Space directory so your real Windows user folders and primary skills are never deleted.
 - **Zero-Footprint Portable Mode:** When `portable.flag` sits beside `CoGravity.exe`, CoGravity keeps `spaces.json`, `Spaces\`, and its WebView2 browser profile (`WebView2\`) strictly inside the portable folder using Tauri v2's per-window `data_directory` API, leaving `%LOCALAPPDATA%\dev.cogravity.app` untouched and avoiding process-wide `WEBVIEW2_USER_DATA_FOLDER` leakage into launched `Antigravity.exe` child processes.
-- **Hardened Offline WebView2 CSP & Pinned System Binaries:** CoGravity enforces a strict offline Content Security Policy (`default-src 'self'`, `script-src 'self'`, `object-src 'none'`, `frame-ancestors 'none'`) inside WebView2, restricts external browser opening to compile-time allowlisted HTTPS URLs (`https://github.com/keithligh/CoGravity` and creator attribution), resolves Windows system binaries (`explorer.exe`, `rundll32.exe`) strictly under `%SystemRoot%` to prevent working-directory search-path hijacking, and writes `.lnk` shortcuts natively via Win32 COM (`IShellLinkW` + `IPersistFile`) with zero `powershell.exe` child processes.
+- **Hardened Offline WebView2 CSP & Pinned System Binaries:** CoGravity enforces a strict offline Content Security Policy (`default-src 'self'`, `script-src 'self'`, `object-src 'none'`, `frame-ancestors 'none'`) inside WebView2, restricts external browser opening to compile-time allowlisted HTTPS URLs (`https://github.com/absolutso2new-collab/OrbitSpaces` and creator attribution), resolves Windows system binaries (`explorer.exe`, `rundll32.exe`) strictly under `%SystemRoot%` to prevent working-directory search-path hijacking, and writes `.lnk` shortcuts natively via Win32 COM (`IShellLinkW` + `IPersistFile`) with zero `powershell.exe` child processes.
 
 ## Verifying Downloads
 
-Every official release on [**GitHub Releases**](https://github.com/keithligh/CoGravity/releases) is built directly from public source by GitHub Actions ([`.github/workflows/release.yml`](.github/workflows/release.yml)) with all 7 third-party actions pinned to immutable 40-character commit SHAs, running build and test steps with least-privilege `contents: read` permissions and isolating `contents: write` strictly to tag-gated release publishing, and includes SHA-256 checksums for every `.zip`, `.exe`, and `.msi` asset.
+Every official release on [**GitHub Releases**](https://github.com/absolutso2new-collab/OrbitSpaces/releases) is built directly from public source by GitHub Actions ([`.github/workflows/release.yml`](.github/workflows/release.yml)) with all 7 third-party actions pinned to immutable 40-character commit SHAs, running build and test steps with least-privilege `contents: read` permissions and isolating `contents: write` strictly to tag-gated release publishing, and includes SHA-256 checksums for every `.zip`, `.exe`, and `.msi` asset.
 
 ## Reporting a Security Issue
 
@@ -25,3 +25,4 @@ If you discover a security bug (such as credential leakage between Spaces, unsaf
 1. **Do not** paste OAuth token files (`.gemini/*oauth-token*`) or `app_storage.json` cookies into public issues.
 2. Report privately via GitHub's **Security -> Advisories -> Report a vulnerability** tab (if enabled on the repository), or open a minimal GitHub Issue noting that you have a private security finding so the maintainer can coordinate privately.
 3. Include your CoGravity version, distribution type (`Portable ZIP`, `Setup .exe`, or `.msi`), Windows version, and reproduction steps without sensitive personal data.
+
