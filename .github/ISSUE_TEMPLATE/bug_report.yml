@@ -1,0 +1,55 @@
+name: Bug Report
+description: Report something that didn't work as expected in CoGravity
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Plain-English descriptions are completely welcome.
+
+        > **Privacy Reminder:** Please **never** paste OAuth token files (`*oauth-token*`) or `app_storage.json` cookie contents into an issue.
+
+  - type: dropdown
+    id: distribution
+    attributes:
+      label: Which CoGravity download are you using?
+      options:
+        - Portable ZIP (CoGravity_*_x64-portable.zip)
+        - Standard Setup Installer (CoGravity_*_x64-setup.exe)
+        - Windows MSI Installer (CoGravity_*_x64_en-US.msi)
+        - Built from source
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: CoGravity, Windows & Antigravity 2.0 Versions
+      placeholder: "e.g., CoGravity v0.1.9 · Windows 11 24H2 · Antigravity 2.0 (v2.39.0)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: Tell us what you expected to happen and what actually happened.
+      placeholder: "When I clicked Launch Antigravity on my second Space..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open CoGravity
+        2. Create a new Space with ...
+        3. Click ...
+
+  - type: textarea
+    id: errors
+    attributes:
+      label: Error message or screenshot (optional)
+      description: Paste any error banner text shown in CoGravity or drop a screenshot here (with personal emails cropped out if you prefer).

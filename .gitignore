@@ -1,0 +1,12 @@
+/target
+crates/cogravity-app/node_modules
+crates/cogravity-app/dist
+crates/cogravity-app/src-tauri/target
+crates/cogravity-app/src-tauri/gen
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+/.impeccable
+/docs/governance

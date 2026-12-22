@@ -1,0 +1,166 @@
+COGRAVITY TERMS OF USE, FAIR USE POLICY, RISK DISCLOSURE & LEGAL DISCLAIMER
+Terms Version: 1 | Software: CoGravity (Windows) | License: MIT
+
+===============================================================================
+1. ACCEPTANCE OF TERMS
+===============================================================================
+By downloading, installing, extracting, compiling, or running CoGravity ("the
+Software"), you confirm that you have read, understood, and agree to be bound
+by these Terms of Use, Fair Use Policy, Risk Disclosure, and Legal Disclaimer.
+If you do not agree, click Cancel / Decline, do not install or run CoGravity,
+and remove any downloaded copies from your device.
+
+===============================================================================
+2. INTENDED FAIR USE (AUTHORIZED SINGLE-USER ACCOUNTS ONLY)
+===============================================================================
+CoGravity is provided strictly as a local Windows profile and shortcut manager
+for legitimate, authorized multi-account workflows by a single individual user
+-- such as running separate paid Google AI / Antigravity subscriptions that
+you personally own on independent projects in parallel, or keeping a personal
+Google account separated from an authorized work or client Google Workspace
+account on the same Windows PC.
+
+You must hold valid, lawful authorization for every Google account you sign
+into and must comply in full with:
+  - Google Terms of Service (https://policies.google.com/terms)
+  - Google Antigravity Additional Terms of Service (https://antigravity.google/terms)
+  - Any applicable third-party AI model provider terms
+  - Any applicable employer or Google Workspace administrator policies
+
+===============================================================================
+3. STRICTLY PROHIBITED ABUSE (ZERO TOLERANCE)
+===============================================================================
+The authors and maintainers of CoGravity STRICTLY FORBID using the Software to
+abuse, circumvent, interfere with, or violate Google's Terms of Service,
+third-party model terms, or applicable laws. CoGravity is NOT built for, and
+must NEVER be used for, any of the following prohibited activities:
+
+  (a) Free-tier, trial, or promotional quota farming ("Sybil abuse"):
+      Creating, rotating, or operating bulk, fake, or disposable free accounts
+      to evade rate limits, usage caps, or paid subscription tiers.
+  (b) Account sharing, pooling, or reselling:
+      Sharing, pooling, sublicensing, or reselling individual account
+      entitlements or seats across multiple people, or operating shared or
+      commercial proxy setups.
+  (c) Unauthorized access or ban evasion:
+      Accessing any account you do not own or lack explicit permission to use,
+      evading a prior account suspension or restriction, or bypassing employer
+      or Workspace security controls.
+  (d) Service interference or unlawful automation:
+      Any manual or automated activity that harms, disrupts, scrapes, or abuses
+      Google's infrastructure or violates applicable law.
+
+===============================================================================
+4. TECHNICAL, CREDENTIAL & ACCOUNT RISK DISCLOSURE (ASSUMPTION OF RISK)
+===============================================================================
+  - Unofficial Windows Isolation Behavior:
+    Although CoGravity launches Google's unmodified official Antigravity.exe
+    binary without modifying executables or proxying network traffic, its
+    Windows keyring-collision isolation (--user-data-dir, USERPROFILE / HOME
+    scoping, SSH_CONNECTION, and local -keyring-unavailable cache markers)
+    relies on Antigravity's internal environment and file-storage fallback
+    behavior rather than an officially supported or Google-endorsed
+    multi-account desktop feature. Future Antigravity updates may alter,
+    restrict, or break this behavior at any time without notice.
+
+  - Local Credential & Portable Storage Security Risk:
+    To prevent parallel Spaces from overwriting your Primary Windows Credential
+    Manager entry, secondary Spaces rely on Antigravity's local file-backed
+    token storage inside <space>/home/.gemini/ (including auto-refreshing OAuth
+    session files), protected by Windows filesystem permissions rather than
+    Windows Credential Manager. You are solely responsible for securing your
+    PC, avoiding shared or untrusted hosts, never syncing the Spaces folder to
+    public or shared cloud storage, and encrypting removable media (for example,
+    with BitLocker) if you run Portable Mode from a USB drive.
+
+  - Sole Enforcement Discretion Belongs to Google:
+    Running multiple concurrent sessions from the same machine or public IP
+    address remains visible to Google. Google LLC retains sole discretion to
+    interpret and enforce its Terms of Service, apply rate limits, challenge
+    sessions, or suspend or terminate Antigravity or account access. Using
+    CoGravity does NOT grant immunity from Google's Terms of Service or
+    anti-abuse enforcement.
+
+  - Local Workspace & Data Precaution:
+    You remain solely responsible for maintaining backups of your repositories,
+    local workspaces, and configuration files.
+
+===============================================================================
+5. DISCLAIMER OF WARRANTIES, LIMITATION OF LIABILITY & SOLE USER RESPONSIBILITY
+===============================================================================
+  - Provided "AS IS" Without Warranty:
+    Pursuant to the MIT License below, CoGravity is provided strictly "AS IS"
+    and "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, express or implied,
+    including without limitation warranties of merchantability, fitness for a
+    particular purpose, non-infringement, accuracy, or ongoing compatibility
+    with Google Antigravity.
+
+  - Zero Responsibility for How Others Use This Software:
+    The authors, maintainers, and contributors of CoGravity are NOT responsible
+    or liable for how any user or third party chooses to use or misuse this
+    Software. To the maximum extent permitted by applicable law, in no event
+    shall the authors, maintainers, or contributors be liable for any claim,
+    loss, or direct, indirect, incidental, special, exemplary, or consequential
+    damages under any legal theory (whether in contract, tort, negligence,
+    strict liability, or otherwise) -- including, without limitation,
+    Antigravity access restrictions, account flags, suspensions, bans, quota or
+    subscription forfeiture, credential exposure, data loss, or business
+    interruption -- arising from, out of, or in connection with CoGravity or
+    the use or inability to use the Software.
+
+  - Sole User Responsibility & Hold Harmless:
+    You use CoGravity ENTIRELY AT YOUR OWN RISK. You alone are responsible for
+    your accounts, conduct, and compliance with all third-party terms and
+    applicable laws. To the maximum extent permitted by applicable law, you
+    agree to indemnify and hold harmless the authors, maintainers, and
+    contributors from any claims, liabilities, or damages arising out of your
+    misuse of the Software or violation of third-party terms or laws.
+
+  - No Support for Abuse & Right to Discontinue:
+    Maintainers will not provide technical support for abusive or
+    Terms-violating usage and reserve the right to modify, suspend, or
+    discontinue CoGravity or remove builds/releases at any time without notice.
+
+  - License Scope, Non-Affiliation & Non-Legal-Advice Notice:
+    The MIT License below governs copyright permissions for CoGravity's own
+    source code only and grants no rights, licenses, endorsements, or
+    exemptions under Google's or any third party's Terms of Service. CoGravity
+    is an independent open-source utility and is NOT affiliated with,
+    associated with, authorized by, sponsored by, or endorsed by Google LLC or
+    Alphabet Inc. "Google" and "Google Antigravity" are trademarks of Google
+    LLC, referenced strictly for nominative compatibility identification.
+    Nothing in this notice constitutes legal advice.
+
+===============================================================================
+6. MIT LICENSE
+===============================================================================
+MIT License
+
+Copyright (c) 2026 Keith Li (https://www.linkedin.com/in/keithlihk/ / https://keithli.com)
+
+Original Creator Attribution:
+This project (CoGravity) was created by Keith Li
+(https://www.linkedin.com/in/keithlihk/ / keithli.com).
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+1. The above copyright notice, the Original Creator Attribution notice, and
+   this permission notice shall be included in all copies or substantial
+   portions of the Software.
+2. Any use, reproduction, modification, derivative work, or redistribution of
+   the source code (in whole or in substantial part) must retain and include
+   the attribution that this project was created by Keith Li
+   (https://www.linkedin.com/in/keithlihk/ / keithli.com).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

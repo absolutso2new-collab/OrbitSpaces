@@ -1,0 +1,28 @@
+{
+  "name": "cogravity-app",
+  "private": true,
+  "version": "0.1.9",
+  "description": "React + Tauri v2 frontend for CoGravity: parallel Google Antigravity 2.0 Spaces for Vibe Coders.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/contracts.test.ts",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.2.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

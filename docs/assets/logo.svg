@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 36 36" fill="none" role="img" aria-label="CoGravity Logo">
+  <rect x="1.5" y="1.5" width="33" height="33" rx="9" fill="#111521" stroke="rgba(255,255,255,0.14)" stroke-width="1" />
+  <circle cx="18" cy="18" r="10.2" stroke="rgba(186,204,255,0.22)" stroke-width="1" />
+  <circle cx="14.2" cy="15.8" r="6" fill="url(#cg-indigo)" />
+  <circle cx="22.4" cy="20.6" r="4.9" fill="url(#cg-emerald)" />
+  <defs>
+    <radialGradient id="cg-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(12.2 13.4) rotate(48) scale(10.2)">
+      <stop stop-color="#A5B4FC" />
+      <stop offset="1" stop-color="#4F46E5" />
+    </radialGradient>
+    <radialGradient id="cg-emerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20.6 18.6) rotate(48) scale(8.5)">
+      <stop stop-color="#6EE7B7" />
+      <stop offset="1" stop-color="#059669" />
+    </radialGradient>
+  </defs>
+</svg>

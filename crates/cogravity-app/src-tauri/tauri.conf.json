@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "CoGravity",
+  "mainBinaryName": "CoGravity",
+  "version": "0.1.9",
+  "identifier": "dev.cogravity.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "CoGravity",
+        "create": false,
+        "width": 960,
+        "height": 700,
+        "minWidth": 520,
+        "minHeight": 540,
+        "resizable": true,
+        "visible": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi"],
+    "category": "DeveloperTool",
+    "copyright": "Copyright (c) 2026 Keith Li (https://www.linkedin.com/in/keithlihk/ / keithli.com)",
+    "license": "MIT",
+    "licenseFile": "../../../TERMS_AND_DISCLAIMER.txt",
+    "shortDescription": "Parallel Google Antigravity 2.0 account Spaces for Windows",
+    "longDescription": "Run multiple isolated Google Antigravity 2.0 accounts side-by-side on Windows with color-badged Desktop shortcuts, optional shared Skills & Plugins, and zero background RAM.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ]
+  }
+}

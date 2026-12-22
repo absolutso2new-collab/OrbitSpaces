@@ -1,0 +1,25 @@
+name: Feature Request
+description: Suggest an improvement for running parallel Google Antigravity 2.0 Spaces
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        CoGravity is built specifically to make running multiple **Google Antigravity 2.0** accounts side-by-side effortless for Vibe Coders. Tell us what would make your workflow even smoother!
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow problem are you trying to solve?
+      placeholder: "When I'm working on 3 projects across 3 Google accounts..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How would you like it to work?
+      placeholder: "A simple toggle or button that..."
+    validations:
+      required: true

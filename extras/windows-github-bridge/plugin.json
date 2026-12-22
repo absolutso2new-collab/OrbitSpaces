@@ -1,0 +1,17 @@
+{
+  "name": "windows-github-bridge",
+  "displayName": "Windows GitHub CLI Bridge",
+  "version": "1.0.0",
+  "description": "Prevents false 'token in keyring is invalid' stops on Windows by routing GitHub API operations through in-memory gh auth token and PowerShell Invoke-RestMethod while using native git for pushes.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Keith Li",
+    "url": "https://keithli.com"
+  },
+  "repository": "https://github.com/keithligh/CoGravity",
+  "suggestedPrompts": [
+    "Check the latest GitHub Actions workflow runs for this repository",
+    "Create a new private GitHub repository and push main",
+    "Verify my GitHub authentication status and active token scopes"
+  ]
+}
