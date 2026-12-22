@@ -1,4 +1,4 @@
-import { LANGUAGE_OPTIONS, type UiLanguage, type UiMessages } from "../i18n.ts";
+﻿import { LANGUAGE_OPTIONS, type UiLanguage, type UiMessages } from "../i18n.ts";
 import { BrandMark, IconHelp, IconPlus, IconSettings } from "../icons.tsx";
 
 interface ToolbarProps {
@@ -38,7 +38,7 @@ export function Toolbar({
         <div className="toolbar-brand">
           <BrandMark />
           <div className="brand-inline">
-            <h1>CoGravity</h1>
+            <h1>OrbitSpaces</h1>
             {portableMode && <span className="mode-pill">{t.portableBadge}</span>}
           </div>
 
@@ -104,3 +104,4 @@ export function Toolbar({
     </header>
   );
 }
+

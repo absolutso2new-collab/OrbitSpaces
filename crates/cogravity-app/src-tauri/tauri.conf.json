@@ -1,9 +1,9 @@
-{
+﻿{
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "OrbitSpaces",
-  "mainBinaryName": "CoGravity",
+  "mainBinaryName": "OrbitSpaces",
   "version": "0.1.9",
-  "identifier": "dev.cogravity.app",
+  "identifier": "dev.OrbitSpaces.app",
   "build": {
     "beforeDevCommand": "npm run dev",
     "devUrl": "http://127.0.0.1:1420",
@@ -14,7 +14,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "CoGravity",
+        "title": "OrbitSpaces",
         "create": false,
         "width": 960,
         "height": 700,
@@ -45,3 +45,4 @@
     ]
   }
 }
+
