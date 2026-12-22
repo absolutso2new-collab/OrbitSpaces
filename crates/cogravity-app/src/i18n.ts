@@ -431,7 +431,7 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
     metaChangeButton: "Change",
     metaSpacesFolderLabel: "Spaces Folder",
     metaCreatorLabel: "Created by",
-    metaCreatorValue: "absolutso2new-collab",
+    metaCreatorValue: "w3ritt",
     gotItButton: "Got It",
     noticeLoadFailed: (err) => `Could not load Spaces: ${err}`,
     noticePreviewCannotCreate:
@@ -703,7 +703,7 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
     metaChangeButton: "變更",
     metaSpacesFolderLabel: "空間資料夾",
     metaCreatorLabel: "原創作者",
-    metaCreatorValue: "absolutso2new-collab",
+    metaCreatorValue: "w3ritt",
     gotItButton: "知道了",
     noticeLoadFailed: (err) => `無法載入空間清單：${err}`,
     noticePreviewCannotCreate:
@@ -969,7 +969,7 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
     metaChangeButton: "更改",
     metaSpacesFolderLabel: "空间目录",
     metaCreatorLabel: "原创作者",
-    metaCreatorValue: "absolutso2new-collab",
+    metaCreatorValue: "w3ritt",
     gotItButton: "知道了",
     noticeLoadFailed: (err) => `无法加载空间列表：${err}`,
     noticePreviewCannotCreate:
@@ -1073,5 +1073,6 @@ export const MESSAGES: Record<UiLanguage, UiMessages> = {
     },
   },
 };
+
 
 
