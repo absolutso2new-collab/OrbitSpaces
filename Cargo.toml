@@ -1,4 +1,4 @@
-﻿[workspace]
+[workspace]
 resolver = "2"
 members = [
     "crates/cogravity-core",
@@ -8,7 +8,7 @@ members = [
 [workspace.package]
 version = "0.1.9"
 edition = "2021"
-authors = ["w3ritt (https://www.linkedin.com/in/keithlihk/ / github.com/absolutso2new-collab/OrbitSpaces)"]
+authors = ["w3ritt"]
 license = "MIT"
 repository = "https://github.com/absolutso2new-collab/OrbitSpaces"
 description = "Run multiple isolated Google Antigravity 2.0 accounts side-by-side on Windows with color-badged Desktop shortcuts and zero background RAM."
